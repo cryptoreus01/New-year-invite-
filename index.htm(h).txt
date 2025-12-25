@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Year Eve 🎆</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 Happy New Year 2026 🎉</h1>
+    <p>You’re invited to a private New Year celebration</p>
+    <div id="message"></div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("invite");
+
+    const allowed = {
+      "A9xP2": "Welcome Aarav 🎆",
+      "K7Lm8": "Welcome Riya ✨",
+      "Q2Z91": "Welcome Kabir 🥂",
+      "M8Yt5": "Welcome Ananya 🎇"
+    };
+
+    if (allowed[code]) {
+      document.getElementById("message").innerText = allowed[code];
+    } else {
+      document.body.innerHTML = "<h2>❌ Access Denied</h2>";
+    }
+  </script>
+</body>
+</html>
